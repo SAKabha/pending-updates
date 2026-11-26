@@ -2,8 +2,8 @@
   "schema": 1,
   "product": "pending",
   "channel": "playtest",
-  "minimum_build": 10,
-  "latest_build": 10,
-  "latest_version": "0.9.20261024.10",
+  "minimum_build": 20,
+  "latest_build": 20,
+  "latest_version": "0.9.20261126.20",
   "download_url": ""
 }
